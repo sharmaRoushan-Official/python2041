@@ -1,0 +1,158 @@
+
+{
+    "school": "ABC International School",
+    "location": "Pune",
+    "established": 2010,
+    "students": [
+        {
+            "id": 101,
+            "name": "Rahul",
+            "age": 20,
+            "gender": "Male",
+            "city": "Pune",
+            "department": "Computer Science",
+            "marks": {
+                "python": 85,
+                "java": 78,
+                "database": 92
+            },
+            "attendance": 90,
+            "active": true
+        },
+        {
+            "id": 102,
+            "name": "Priya",
+            "age": 21,
+            "gender": "Female",
+            "city": "Mumbai",
+            "department": "Data Science",
+            "marks": {
+                "python": 95,
+                "java": 88,
+                "database": 91
+            },
+            "attendance": 95,
+            "active": true
+        },
+        {
+            "id": 103,
+            "name": "Amit",
+            "age": 19,
+            "gender": "Male",
+            "city": "Delhi",
+            "department": "Computer Science",
+            "marks": {
+                "python": 65,
+                "java": 70,
+                "database": 60
+            },
+            "attendance": 75,
+            "active": false
+        },
+        {
+            "id": 104,
+            "name": "Sneha",
+            "age": 22,
+            "gender": "Female",
+            "city": "Pune",
+            "department": "Data Science",
+            "marks": {
+                "python": 90,
+                "java": 95,
+                "database": 89
+            },
+            "attendance": 98,
+            "active": true
+        },
+        {
+            "id": 105,
+            "name": "Vikash",
+            "age": 20,
+            "gender": "Male",
+            "city": "Patna",
+            "department": "Computer Science",
+            "marks": {
+                "python": 72,
+                "java": 68,
+                "database": 75
+            },
+            "attendance": 80,
+            "active": true
+        },
+        {
+            "id": 106,
+            "name": "Anjali",
+            "age": 23,
+            "gender": "Female",
+            "city": "Mumbai",
+            "department": "Data Science",
+            "marks": {
+                "python": 88,
+                "java": 92,
+                "database": 96
+            },
+            "attendance": 92,
+            "active": false
+        },
+        {
+            "id": 107,
+            "name": "Rohit",
+            "age": 21,
+            "gender": "Male",
+            "city": "Delhi",
+            "department": "Computer Science",
+            "marks": {
+                "python": 55,
+                "java": 60,
+                "database": 65
+            },
+            "attendance": 65,
+            "active": true
+        },
+        {
+            "id": 108,
+            "name": "Pooja",
+            "age": 20,
+            "gender": "Female",
+            "city": "Pune",
+            "department": "Data Science",
+            "marks": {
+                "python": 98,
+                "java": 96,
+                "database": 94
+            },
+            "attendance": 99,
+            "active": true
+        },
+        {
+            "id": 109,
+            "name": "Karan",
+            "age": 22,
+            "gender": "Male",
+            "city": "Patna",
+            "department": "Computer Science",
+            "marks": {
+                "python": 80,
+                "java": 82,
+                "database": 78
+            },
+            "attendance": 85,
+            "active": false
+        },
+        {
+            "id": 110,
+            "name": "Neha",
+            "age": 19,
+            "gender": "Female",
+            "city": "Mumbai",
+            "department": "Data Science",
+            "marks": {
+                "python": 75,
+                "java": 85,
+                "database": 80
+            },
+            "attendance": 88,
+            "active": true
+        }
+    ]
+}
