@@ -1,0 +1,269 @@
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat["students"]
+print("Name:",name)
+total=0
+for student in name:
+    val=student['name']
+    print(val)
+
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat["students"]
+print("Name:",name)
+total=0
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    print("name:",nm,"id:",id,"Age:",age)
+
+
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat["students"]
+print("Name:",name)
+total=0
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    if city=='Pune':
+        print("name:",nm,"id:",id,"Age:",age)
+
+
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat["students"]
+print("Name:",name)
+total=0
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    if age>20:
+        print("name:",nm,"id:",id,"Age:",age)
+		
+		
+		import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat["students"]
+print("Name:",name)
+total=0
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    gender=student['gender']
+    if gender=='Female':
+        print("name:",nm,"id:",id,"Age:",age,"Gender",gender)
+
+
+
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat["students"]
+#print("Name:",name)
+total=0
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    gender=student['gender']
+    department=student['department']
+    if department=="Computer Science":
+        print("name:",nm,"id:",id,"Age:",age,"Gender",gender,"department:",department)
+
+
+
+#Display students whose attendance is greater than or equal to 90%.
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat["students"]
+#print("Name:",name)
+total=0
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    gender=student['gender']
+    department=student['department']
+    attendance=student['attendance']
+    if attendance>90:
+        print("name:",nm,"id:",id,"Age:",age,"Gender",gender,"department:",department,"attendance",attendance)
+
+#Display Python, Java, and Database marks of every student.
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat['students']
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    gender=student['gender']
+    department=student['department']
+    mark = student['marks']
+    for subject, mark in mark.items():      
+        print("name:",nm,"id:",id,"Age:",age,"subject",subject,"marks:",mark)
+
+
+#Calculate the total marks of each student.
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat['students']
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    gender=student['gender']
+    department=student['department']
+    mark = student['marks']
+    total = 0 
+    for subject, mark in mark.items():   
+        total = mark+total   
+    print("name:",nm,"id:",id,"Age:",age,"total",total)
+
+
+#Calculate the average marks of each student.
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat['students']
+
+total=0
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    gender=student['gender']
+    department=student['department']
+    mark = student['marks']
+    total = 0 
+    le=len(mark)
+    for subject, mark in mark.items():   
+        total = mark+total
+        avg=round(total/le,2)
+    print("name:",nm,"id:",id,"Age:",age,"total",total,"Average:",avg)
+    
+#Find the student with the highest Python marks.
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat['students']
+ls=[]
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    gender=student['gender']
+    department=student['department']
+    mark = student['marks']
+    for subject, mark in mark.items():   
+                if subject == 'python':
+                    ls.append(mark)
+                    mx=max(ls)
+name = dat['students']
+for student in name:
+     mark = student['marks']
+     for subject, mark in mark.items():   
+                    if subject == 'python' and mx==mark:
+                     print("name:",nm,"id:",id,"Age:",age,"subject",subject,"marks:",mark)
+					 
+					 
+#Find the student with the lowest java marks.
+import json
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+name = dat['students']
+ls=[]
+for student in name:
+    nm=student['name']
+    id=student['id']
+    age=student['age']
+    city=student['city']
+    gender=student['gender']
+    department=student['department']
+    mark = student['marks']
+    for subject, mark in mark.items():   
+                if subject == 'java':
+                    ls.append(mark)
+                    mx=min(ls)
+name = dat['students']
+for student in name:
+     mark = student['marks']
+     for subject, mark in mark.items():   
+                    if subject == 'java' and mx==mark:
+                     print("name:",nm,"id:",id,"Age:",age,"subject",subject,"marks:",mark)
+					 
+					 
+#Find students who scored more than 80 marks in all three 
+import json
+import pandas as pd
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+df = pd.json_normalize(
+    dat,
+    record_path=['students']
+   )
+#print(df)
+high_scorers = df[
+    (df["marks.python"] > 80) & 
+    (df["marks.java"] > 80) & 
+    (df["marks.database"] > 80)
+]
+print(high_scorers)
+
+
+
+#Display students whose average marks are greater than 85.
+import json
+import pandas as pd
+file="D:\\Python2041\\students_2.json"
+with open(file,'r') as file:
+    dat=json.load(file)
+df = pd.json_normalize(
+    dat,
+    record_path=['students']
+   )
+#print(df)
+high_scorers = (df.groupby("name",)[["marks.python","marks.java","marks.database"]]
+.sum()
+.sum(axis=1)
+.reset_index(name='total_sum')
+)
+
+high_scorers["average"] = high_scorers["total_sum"] / 3 
+
+result = high_scorers[high_scorers["average"] > 85]
+print(result)
